@@ -71,3 +71,7 @@ Separate read-aloud controls for visible questions/text and answer choices. Expl
 
 ## V29 — Quatre nouveaux mini-jeux (24 au total)
 La page `games.html` ajoute Les animaux, La météo, Jours et saisons et Mon corps. Chaque jeu dispose de six questions à réponse vérifiable et réutilise le quiz existant, les trois niveaux (deux choix en Découverte, trois en Pratique et Défi) et le retour vert/rouge avec possibilité de réessayer. Aucun score, chronomètre ni stockage. Tests : `node --test tests/games.test.mjs tests/games-extra.test.mjs`. Vérification dans le navigateur à réaliser.
+
+## Version et politique de sécurité
+
+Version 29.0.0 (`package.json`), d'après la dernière édition décrite ci-dessus (V29). Le site est servi avec la politique de `_headers` : scripts et styles de ce site uniquement, aucune connexion vers un autre site. `tests/policy.test.mjs` vérifie que les treize pages la respectent.
